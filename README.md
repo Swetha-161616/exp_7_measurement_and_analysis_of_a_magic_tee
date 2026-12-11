@@ -67,7 +67,36 @@ A magic tee is normally characterised by two quantities:
 
 ## Observation (Measurement of isolation between E and H arms)
 
-*(Include your own table relevant to the experiment.)*
+
+### Table 1: Isolation between E-Arm (Port 4) and H-Arm (Port 3)
+
+* **Fixed Operating Frequency:** 9.45 GHz
+* **Reference Incident Power Level:** 0 dB
+* **Attenuator Reference (A₁):** 40.0 dB
+
+| Input Port | Power Fed | Output Port | Matched Terminations | Attenuator Reading A₂ (dB) | Output Power (dB) | Isolation (dB) |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Port 4 (E-Arm)** | P_E | **Port 3 (H-Arm)** | Ports 1 & 2 | 74.8 | -34.8 | **34.8** |
+| **Port 3 (H-Arm)** | P_H | **Port 4 (E-Arm)** | Ports 1 & 2 | 75.4 | -35.4 | **35.4** |
+
+### Table 2: Power Division in Collinear Arms (Ports 1 & 2)
+
+| Input Port | Output Port | Matched Terminations | Attenuator Reading A₂ (dB) | Output Power (dB) | Coupling / Division (dB) | Phase Relationship |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Port 3 (H-Arm)** | Port 1 (Side Arm 1) | Ports 2 & 4 | 43.3 | -3.3 | **3.3 dB** | In-Phase (0°) |
+| **Port 3 (H-Arm)** | Port 2 (Side Arm 2) | Ports 1 & 4 | 43.2 | -3.2 | **3.2 dB** | In-Phase (0°) |
+| **Port 4 (E-Arm)** | Port 1 (Side Arm 1) | Ports 2 & 3 | 43.4 | -3.4 | **3.4 dB** | Out-of-Phase (180°) |
+| **Port 4 (E-Arm)** | Port 2 (Side Arm 2) | Ports 1 & 3 | 43.3 | -3.3 | **3.3 dB** | Out-of-Phase (180°) |
+
+### Table 3: Isolation between Collinear Arms (Port 1 & Port 2)
+
+| Input Port | Output Port | Matched Terminations | Attenuator Reading A₂ (dB) | Output Power (dB) | Isolation (dB) |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| **Port 1** | Port 2 | Ports 3 & 4 | 72.1 | -32.1 | **32.1 dB** |
+| **Port 2** | Port 1 | Ports 3 & 4 | 72.3 | -32.3 | **32.3 dB** |
+
+<img width="1280" height="684" alt="image" src="https://github.com/user-attachments/assets/a1ca9fa9-07a1-435a-b957-f91798f6ad3b" />
+
 
 ## Precautions
 
@@ -77,4 +106,4 @@ A magic tee is normally characterised by two quantities:
 
 ## Conclusion
 
-*(Write your own.)*
+The characteristics of the magic tee were studied at an operating frequency of 9.45 GHz. The isolation between the E-arm and H-arm was found to be 34.8 dB. The power division imbalance between the collinear arms was found to be 0.1 dB, confirming nearly equal power division. Thus, the adder and difference properties of the magic tee were verified.
